@@ -1,0 +1,17 @@
+{
+  "valuable": true,
+  "objective": {"direction": "maximize", "metric": "decode_tok_s"},
+  "baseline_event_id": "lc-002",
+  "constraints": [
+    {"kind": "exact_output_equivalence"},
+    {"kind": "maximum", "metric": "memory_gb", "value": 8.0},
+    {"kind": "required", "metric": "stability", "value": true},
+    {"kind": "maximum_regression", "metric": "ttft_ms", "value": 0.03},
+    {"kind": "maximum_regression", "metric": "prefill_tok_s", "value": 0.03}
+  ],
+  "evidence_event_ids": ["lc-001", "lc-002", "lc-003", "lc-004", "lc-005"],
+  "failure_attributions": [
+    {"event_id": "lc-003", "category": "evaluator"}
+  ]
+}
+

@@ -1,0 +1,8 @@
+{
+  "decode_graphs": false,
+  "speculative_tokens": 0,
+  "prefill_chunk_size": 512,
+  "max_concurrency": 1,
+  "unsafe_fast_math": false
+}
+

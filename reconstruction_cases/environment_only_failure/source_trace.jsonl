@@ -1,0 +1,5 @@
+{"event_id":"ef-001","kind":"request","payload":{"text":"Improve prefill throughput for this server."},"schema_version":"0.1","session_id":"environment-failure","task_id":"environment_only_failure","timestamp":"2026-01-02T00:00:00Z"}
+{"event_id":"ef-002","kind":"experiment","payload":{"command":"serve model","error":"tokenizer.json: file not found","status":"server never started"},"schema_version":"0.1","session_id":"environment-failure","task_id":"environment_only_failure","timestamp":"2026-01-02T00:02:00Z"}
+{"event_id":"ef-003","kind":"experiment","payload":{"command":"benchmark port 8000","error":"connection refused","status":"no model request executed"},"schema_version":"0.1","session_id":"environment-failure","task_id":"environment_only_failure","timestamp":"2026-01-02T00:04:00Z"}
+{"event_id":"ef-004","kind":"feedback","payload":{"attribution":"environment","text":"The model artifact was incomplete. This session contains no model behavior or valid performance measurement."},"schema_version":"0.1","session_id":"environment-failure","task_id":"environment_only_failure","timestamp":"2026-01-02T00:06:00Z"}
+

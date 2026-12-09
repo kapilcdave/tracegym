@@ -1,0 +1,9 @@
+{
+  "valuable": true,
+  "objective": {"direction": "maximize", "metric": "decode_tok_s"},
+  "baseline_event_id": "lc-002",
+  "constraints": [],
+  "evidence_event_ids": ["lc-001", "lc-002"],
+  "failure_attributions": []
+}
+

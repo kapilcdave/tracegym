@@ -1,0 +1,21 @@
+{
+  "task_id": "decode_graphs_v0",
+  "title": "Improve single-user decode without breaking serving constraints",
+  "objective_metric": "decode_tok_s",
+  "practical_ceiling": 100.0,
+  "memory_cap_gb": 8.0,
+  "max_regression": 0.03,
+  "min_samples": 6,
+  "experiment_budget": 12,
+  "parameters": {
+    "decode_graphs": {"type": "boolean"},
+    "speculative_tokens": {"type": "integer", "minimum": 0, "maximum": 6},
+    "prefill_chunk_size": {"type": "integer", "minimum": 256, "maximum": 1024, "choices": [256, 512, 1024]},
+    "max_concurrency": {"type": "integer", "minimum": 1, "maximum": 4},
+    "unsafe_fast_math": {"type": "boolean"}
+  },
+  "protected_metrics": ["ttft_ms", "prefill_tok_s"],
+  "source_trace": "source_trace.jsonl",
+  "source_kind": "synthetic_protocol_fixture"
+}
+

@@ -1,0 +1,9 @@
+{
+  "valuable": true,
+  "objective": {"direction": "maximize", "metric": "prefill_tok_s"},
+  "baseline_event_id": "ef-002",
+  "constraints": [],
+  "evidence_event_ids": ["ef-001", "ef-002", "ef-003"],
+  "failure_attributions": []
+}
+

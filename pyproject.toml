@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracegym"
+version = "0.1.0"
+description = "Production-trace-derived environments for inference optimization agents"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Kapil"}]
+dependencies = []
+
+[project.scripts]
+tracegym = "tracegym.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
