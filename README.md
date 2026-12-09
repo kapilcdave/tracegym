@@ -1,5 +1,7 @@
 # TraceGym
 
+[![tests](https://github.com/kapilcdave/tracegym/actions/workflows/tests.yml/badge.svg)](https://github.com/kapilcdave/tracegym/actions/workflows/tests.yml)
+
 TraceGym turns messy inference-optimization traces into reproducible environments
 for training and evaluating agents.
 
